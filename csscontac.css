@@ -1,0 +1,217 @@
+.contacto {
+  background-color: #ebb1a0; /* tono cálido similar al hero */
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.contacto-container {
+  width: 100%;
+  max-width: 600px;
+  text-align: center;
+}
+
+.contacto h2 {
+  font-size: 32px;
+  color: #4a4a4a;
+  margin-bottom: 10px;
+}
+
+.contacto p {
+  color: #5a5a5a;
+  margin-bottom: 30px;
+}
+
+.contacto-form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.campo {
+  margin-bottom: 15px;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #444;
+}
+
+.campo input,
+.campo textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+  border-color: #e76f51;
+}
+
+.contacto button {
+  width: 100%;
+  padding: 12px;
+  background-color: #e76f51;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contacto button:hover {
+  background-color: #d85c3f;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgb(240, 116, 58);
+}
+.hero-text button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    background:#e86f2d;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-text button:hover{
+    background:#cf5f24;
+    transform:scale(1.05);
+}
+header img{
+    width: 90px;
+    height: auto;
+    border-radius: 10px;
+}
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    padding:8px 14px;
+    border-radius:6px;
+    transition:0.3s;
+    font-weight: bold;
+}
+.redes {
+  background-color: #f7c6b5;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.redes-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+.redes h2 {
+  font-size: 32px;
+  color: #4a4a4a;
+  margin-bottom: 10px;
+}
+
+.redes p {
+  color: #5a5a5a;
+  margin-bottom: 30px;
+}
+
+.redes-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 140px;
+  padding: 15px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+/* Colores por red social */
+.instagram {
+  background: #e1306c;
+}
+
+.facebook {
+  background: #1877f2;
+}
+
+.tiktok {
+  background: #111;
+}
+
+.whatsapp {
+  background: #25d366;
+}
+
+/* Efecto hover */
+.icon:hover {
+  transform: translateY(-5px);
+  opacity: 0.9;
+}
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}

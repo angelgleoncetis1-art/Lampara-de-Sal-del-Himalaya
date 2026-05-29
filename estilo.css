@@ -1,0 +1,147 @@
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#ebb1a0;
+}
+
+
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgb(240, 116, 58);
+}
+
+.logo{
+    font-weight:bold;
+    color:#555;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:#777;
+}
+
+
+/* HERO */
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:80px;
+    gap:60px;
+}
+
+.hero img{
+    width:250px;
+}
+
+.hero-text h1{
+    font-size:40px;
+    color:#555;
+}
+
+.hero-text p{
+    color:#777;
+}
+
+nav a{
+    margin-left:25px;
+    text-decoration:none;
+    color:white;
+    padding:8px 14px;
+    border-radius:6px;
+    transition:0.3s;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background:rgba(255,255,255,0.25);
+}
+
+
+/* BENEFICIOS */
+
+.beneficios{
+    text-align:center;
+    padding:60px;
+}
+
+.beneficios h2{
+    color:#777;
+}
+
+.beneficios-grid{
+    display:flex;
+    justify-content:center;
+    gap:60px;
+    margin-top:40px;
+}
+
+.beneficio img{
+    width:100px;
+}
+
+.beneficio p{
+    margin-top:10px;
+    color:#666;
+}
+.hero-text button{
+    margin-top:20px;
+    padding:12px 30px;
+    border:none;
+    background:#e86f2d;
+    color:white;
+    font-size:16px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-text button:hover{
+    background:#cf5f24;
+    transform:scale(1.05);
+}
+header img{
+    width: 90px;
+    height: auto;
+    border-radius: 10px;
+}
+.footer {
+  background-color: #222;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 40px;
+}
+
+.footer-container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
